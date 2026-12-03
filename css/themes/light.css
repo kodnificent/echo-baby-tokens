@@ -92,6 +92,10 @@
   --pro-tag-surface: #FFD6F7;
   --pro-tag-on: #7E0A81;
 
+  /* Warning card: a risk, not yet a failure; red stays for errors and deleting */
+  --warning-surface: #FFEDB8;
+  --warning-on: #4A3800;
+
   /* Custom tracker colours, picked by the person */
   --tracker-color-red: #E53935;
   --tracker-color-pink: #D81B60;
