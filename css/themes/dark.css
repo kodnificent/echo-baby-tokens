@@ -109,4 +109,14 @@
   --tracker-color-deepOrange: #FFAB91;
   --tracker-color-brown: #BCAAA4;
   --tracker-color-blueGrey: #B0BEC5;
+
+  /* The 8 colours of the Create a tracker page, in the order it draws them */
+  --custom-tracker-red: #FCA5A5;
+  --custom-tracker-orange: #FDBA74;
+  --custom-tracker-amber: #FCD34D;
+  --custom-tracker-green: #BEF264;
+  --custom-tracker-teal: #5EEAD4;
+  --custom-tracker-blue: #7DD3FC;
+  --custom-tracker-purple: #D8B4FE;
+  --custom-tracker-pink: #F9A8D4;
 }
