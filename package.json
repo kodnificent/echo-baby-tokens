@@ -4,7 +4,7 @@
   "description": "Design tokens for Echo Baby — Material Design 3 colors, typography, spacing, elevation, shape, and motion.",
   "license": "MIT",
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test \"test/*.test.mjs\""
   },
   "files": [
     "css/",
